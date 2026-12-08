@@ -126,7 +126,6 @@ SELECT
 FROM product;
 
 
-
 --END QUERY
 
 
