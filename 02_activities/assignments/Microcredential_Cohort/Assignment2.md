@@ -56,9 +56,13 @@ The store wants to keep customer addresses. Propose two architectures for the CU
 
 **HINT:** search type 1 vs type 2 slowly changing dimensions. 
 
-```
-Your answer...
-```
+
+For CUSTOMER_ADDRESS, I thought about two possible designs.
+
+The first option keeps just one row for each customer and updates the address whenever they move. This means the table always shows their current address, but we lose any record of their previous addresses. This is called a Type 1 Slowly Changing Dimension, because we overwrite the old information instead of keeping a history.
+
+The second option adds a new row every time a customer's address changes, instead of updating the existing one. We also keep fields like start_date, end_date, and is_current to track when each address was active. This way, we can see the customer's full address history and, for example, know which address they had when a previous order was placed. This is called a Type 2 Slowly Changing Dimension, because it keeps the history by adding new records rather than overwriting the old ones.
+
 
 ***
 
