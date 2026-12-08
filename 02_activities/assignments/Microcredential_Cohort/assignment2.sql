@@ -21,13 +21,13 @@ nulls, and 'unit' for the second column with nulls.
 The `||` values concatenate the columns into strings. 
 Edit the appropriate columns -- you're making two edits -- and the NULL rows will be fixed. 
 All the other rows will remain the same. */
--- QUERY #
+--QUERY 1
 
 SELECT 
 product_name || ', ' || COALESCE(product_size, '') || ' (' || COALESCE(product_qty_type, 'unit') || ')'
 FROM product;
 
--- END QUERY
+--END QUERY
 
 
 --Windowed Functions
