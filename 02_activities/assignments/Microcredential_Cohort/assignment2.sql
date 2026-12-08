@@ -231,9 +231,6 @@ WHERE product_qty_type = 'unit';
 This can be any product you desire (e.g. add another record for Apple Pie). */
 --QUERY 10
 
-Execution finished without errors.
-Result: query executed successfully. Took 0ms, 1 rows affected
-At line 1:
 INSERT INTO product_units (product_id, product_name, product_size, product_category_id, product_qty_type, snapshot_timestamp)
 SELECT product_id, product_name, product_size, product_category_id, product_qty_type, CURRENT_TIMESTAMP
 FROM product
